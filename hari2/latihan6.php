@@ -1,11 +1,11 @@
 <?php
 // Data mahasiswa (array asosiatif)
 $mahasiswa = array(
-    array("nama" => "Arifin", "nilai" => 8.5),
-    array("nama" => "Dewi", "nilai" => 5.7),
-    array("nama" => "Rizal", "nilai" => 6.0),
-    array("nama" => "Putri", "nilai" => 9.2),
-    array("nama" => "Budi", "nilai" => 4.8),
+    array("nama" => "Jeff Bezos", "nilai" => 8.5),
+    array("nama" => "Jack Ma", "nilai" => 5.7),
+    array("nama" => "Elon Musk", "nilai" => 6.0),
+    array("nama" => "Zuckerberg", "nilai" => 9.2),
+    array("nama" => "Bill Gates", "nilai" => 4.8),
 );
 
 // Fungsi hitung total nilai

@@ -1,0 +1,34 @@
+[
+    {
+        "cabang": "Bekasi",
+        "dada": 42000,
+        "paha": 33000,
+        "nasi": 15000,
+        "speedfry": true,
+        "total": 90000
+    },
+    {
+        "cabang": "Bekasi",
+        "dada": 28000,
+        "paha": 88000,
+        "nasi": 35000,
+        "speedfry": true,
+        "total": 151000
+    },
+    {
+        "cabang": "Cikarang",
+        "dada": 24000,
+        "paha": 27000,
+        "nasi": 24000,
+        "speedfry": false,
+        "total": 75000
+    },
+    {
+        "cabang": "Cikarang",
+        "dada": 30000,
+        "paha": 36000,
+        "nasi": 24000,
+        "speedfry": true,
+        "total": 90000
+    }
+]
